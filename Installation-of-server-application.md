@@ -45,10 +45,12 @@ Installation requirements for Device Manager Server:
 
     ![5-default](uploads/2914975a238e8970f35eae190dab1676/5-default.png)
 
-*  Select **Default Web Site**, if you want the web interface to be accessible via default HTTP port 80 via a URL similar to: http://[MachineName]/DeviceManager
+*  Select **Default Web Site**, if you want the web interface to be accessible via default HTTP port 80 via a URL similar to: **http://[PCNAME]/DeviceManager**.
 *  Select **Separate Site**, if you want the web interface to be accessible via a port that is different than the default HTTP port, and the application to be installed as a separate site on IIS. In this scenario, type a port number and press **Test Port** to check if the port is available. If it is not already being used by another service, Next button will be enabled. Example:
 
     ![5-separate](uploads/2f2b0d3852623309777d72578444e6ac/5-separate.png)
+
+    In this mode, web interface will be accessible via **http://[PCNAME]:[PORT]**.
 
     Click **Next** to continue.
 
