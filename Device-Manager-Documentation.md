@@ -8,7 +8,6 @@ Please refer to pages below for installation & use of the application.
 *  [Creating a server administrator account](Documentation Server/2. Creating a server administrator account)
 *  [Managing hardware items](Documentation Server/3. Managing hardware items)
 *  [Server settings overview](Documentation Server/4. Server settings overview)
-*  [Advanced topics](Documentation Server/5. Advanced topics)
 
 **Client documentation:**
 
