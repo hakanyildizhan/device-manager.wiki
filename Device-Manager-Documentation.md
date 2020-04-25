@@ -12,3 +12,4 @@ Please refer to pages below for installation & use of the application.
 **Client documentation:**
 
 *  [Installation of client application](Documentation Client/1. Installation of client application)
+*  [Using the client application](Documentation Client/2. Using the client application)
